@@ -2,6 +2,9 @@ Able is a set of tools that can parse and extract instruments, music sequences a
 The .SND/.SMP format can be found in Crystal Dynamics games released between 1996 and 2000 while the .MUS/.SAM format was used in games released between 2000 and 2007.
 .MUL instead appears in games released between 2003 and 2007.
 
+Examples of games that use these formats:
+Gex 3D, Akuji the Heartless, Legacy of Kain games (Soul Reaver 1 & 2 and Defiance), Walt Disney World Quest: Magical Racing Tour and possibly others.
+
 An oversimplified view of what each format is and what they're used for:
 
 .SND and .SMP can mostly be found in Crystal Dynamics PlayStation games and their structure is conceptually very similar to .VH/.VB/.VAB/.SEQ/.SEP files (the default formats for PlayStation soundbanks and sequences).
