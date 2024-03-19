@@ -1,15 +1,15 @@
-##SND/SMP format
+## SND/SMP format
 
-##MUS/SAM format
+## MUS/SAM format
 
-##MSQ format
+## MSQ format
 
-##CDS format
+## CDS format
 
-##MUL format
+## MUL format
 
-##ADS format
+## ADS format
 
-##VAG format
+## VAG format
 
-##VAB format
+## VAB format
