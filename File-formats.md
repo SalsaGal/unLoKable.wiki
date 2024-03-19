@@ -1,8 +1,8 @@
-## `snd`/`smp` format
+## `snd`/`smp` Format
 
 `.snd`/`.smp` is a proprietary format developed by Crystal Dynamics. Its purpose is to store sequences, custom samples, instrument attributes, etc... Very similar concept to Sony's format (.SEQ/.VH/.VB/.VAB) developed for the PlayStation, or in broader terms, it's a similar concept to MIDI files with their respective SoundFonts or DownLoadable Sounds (.mid/.sf2/.dls). The format is used in Crystal Dynamics games that were developed between 1994 to 2000.
 
-### `snd` header
+### `snd` Header
 
 There are three revisions, while no official name is given we have named them:
 
