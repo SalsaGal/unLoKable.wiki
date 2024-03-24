@@ -60,6 +60,18 @@ Read left to right, the magic number should always read "DNSa". After loading th
 | Reverb mode         | Unsigned 16 bit integer | Little     |
 | Reverb depth        | Unsigned 16 bit integer | Little     |
 
+### `snd` Program Structure
+
+The header specifies how many programs are present, this number cannot exceed 16. Each program has at most 16 zones associated with it. The volume can range from 0 to 127, with a default of 127. The panning has the same range of 0 to 127, but has a default of 64.
+
+| Name                     | Type                    | Endianness |
+| ------------------------ | ----------------------- | ---------- |
+| Number of program zones  | Unsigned 16 bit integer | Little     |
+| First zone               | Unsigned 16 bit integer | Little     |
+| Program volume           | Unsigned 8 bit integer  | N/A        |
+| Program panning position | Unsigned 8 bit integer  | N/A        |
+| Unused                   | Unsigned 16 bit integer | Little     |
+
 ## MUS/SAM format
 
 ## MSQ format
