@@ -2,7 +2,7 @@
 
 `.snd`/`.smp` is a proprietary format developed by Crystal Dynamics. Its purpose is to store sequences, custom samples, instrument attributes, etc... Very similar concept to Sony's format (.SEQ/.VH/.VB/.VAB) developed for the PlayStation, or in broader terms, it's a similar concept to MIDI files with their respective SoundFonts or DownLoadable Sounds (.mid/.sf2/.dls). The format is used in Crystal Dynamics games that were developed between 1994 to 2000.
 
-### `snd` Header
+### Header
 
 There are three revisions, while no official name is given we have named them:
 
@@ -60,7 +60,7 @@ Read left to right, the magic number should always read "DNSa". After loading th
 | Reverb mode         | Unsigned 16 bit integer | Little     |
 | Reverb depth        | Unsigned 16 bit integer | Little     |
 
-### `snd` Program Structure
+### Program Structure
 
 The header specifies how many programs are present, this number cannot exceed 16. Each program has at most 16 zones associated with it. The volume can range from 0 to 127, with a default of 127. The panning has the same range of 0 to 127, but has a default of 64.
 
