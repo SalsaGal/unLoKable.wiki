@@ -29,3 +29,4 @@ Audio data is split up into chunks that are each 16 bytes wide.
 | 1     | Flag           | Others are possible, but most common are 0, 1, 2, 3 (loop end), 6 (loop start), and 7 (stop). |
 | 2-16  | ADPCM          | Data of 28 samples in total                                  |
 
+If a flag of 7 (stop) is encountered, that chunk will not be read and program still playing after reading the previous one.
