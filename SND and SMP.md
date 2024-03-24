@@ -1,6 +1,6 @@
 `.snd`/`.smp` is a proprietary format developed by Crystal Dynamics. Its purpose is to store sequences, custom samples, instrument attributes, etc... Very similar concept to Sony's format (.SEQ/.VH/.VB/.VAB) developed for the PlayStation, or in broader terms, it's a similar concept to MIDI files with their respective SoundFonts or DownLoadable Sounds (.mid/.sf2/.dls). The format is used in Crystal Dynamics games that were developed between 1994 to 2000.
 
-## `snd`
+## SND
 
 ### Header
 
@@ -134,3 +134,16 @@ Each sequence can have to possible magic numbers:
 - **QSMa**, a "Type 1" sequence. The extension `msq` is used which resembles the acronym found in the magic number.
 
 After loading these, the `snd` file should be complete.
+
+## SMP
+
+Sometimes the magic number is absent, you cannot tell ahead of time if it will be present, not even the SND revision will help with 100% certainty. If present the number should be "PMSa", if it is missing, use the first four bytes for the body size and continue with the header being only 4 bytes long.
+
+If extracting from a PlayStation game, the body will contain Sony's proprietary ADPCM, also known as VAG or SONY_4BIT_ADPCM. If from another console you may find other codecs.
+
+| Name         | Type                    | Endianness |
+| ------------ | ----------------------- | ---------- |
+| Magic number | ASCII character x4      | N/A        |
+| Body size    | Unsigned 32 bit integer | Little     |
+
+The body continues for the rest of the file after the header.
