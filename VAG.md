@@ -4,7 +4,7 @@ It was used on many PlayStation 1 and PlayStation 2 games.
 
 ## Header
 
-The magic number should always be "VAGp", and the header size is typically 48 bytes, but sometimes there might be extra padding of 16 zeros making the header 64 bytes long. The sample rate and body size must be at least zero.
+The magic number should always be "VAGp", and the header size is typically 48 bytes, but sometimes there might be extra padding of 16 zeros making the header 64 bytes long. The sample rate and body size must be greater than zero.
 
 | Name         | Type                       | Endianness |
 | ------------ | -------------------------- | ---------- |
