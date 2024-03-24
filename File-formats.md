@@ -87,7 +87,7 @@ The header also specifies the maximum zone count.
 | Lowest key                  | Unsigned 8 bit integer  | Little     | 0 - 127          | 127     |
 | Highest key                 | Unsigned 8 bit integer  | Little     | Lowest key - 127 | 127     |
 | Mode                        | Unsigned 8 bit integer  | Little     |                  |         |
-| Maximum pitch bending range | Unsigned 8 bit integer  | Little     | 0 - ...          |         |
+| Maximum pitch bending range | Unsigned 8 bit integer  | Little     |                  |         |
 | ADSR 1                      | Unsigned 16 bit integer | Little     |                  |         |
 | ADSR 2                      | Unsigned 16 bit integer | Little     |                  |         |
 | Wave index                  | Unsigned 16 bit integer | Little     |                  |         |
