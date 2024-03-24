@@ -6,15 +6,16 @@ It was used on many PlayStation 1 and PlayStation 2 games.
 
 The magic number should always be "VAGp", and the header size is typically 48 bytes, but sometimes there might be extra padding of 16 zeros making the header 64 bytes long. The sample rate and body size must be greater than zero.
 
-| Name         | Type                       | Endianness |
-| ------------ | -------------------------- | ---------- |
-| Magic number | ASCII character x4         | N/A        |
-| Version      | Unsigned 32 bit integer    | Big        |
-| Reserved     | Unsigned 32 bit integer    | Big        |
-| Body size    | Unsigned 32 bit integer    | Big        |
-| Sample rate  | Unsigned 32 bit integer    | Big        |
-| Reserved     | Unsigned 32 bit integer x3 | Big        |
-| Name         | ASCII name x16             | N/A        |
+| Name               | Type                         | Endianness |
+| ------------------ | ---------------------------- | ---------- |
+| Magic number       | ASCII character x4           | N/A        |
+| Version            | Unsigned 32 bit integer      | Big        |
+| Reserved           | Unsigned 32 bit integer      | Big        |
+| Body size          | Unsigned 32 bit integer      | Big        |
+| Sample rate        | Unsigned 32 bit integer      | Big        |
+| Reserved           | Unsigned 32 bit integer x3   | Big        |
+| Name               | ASCII name x16               | N/A        |
+| (OPTIONAL) Padding | Zeroed out 8 bit integer x16 | N/A        |
 
 The body continues until the end of the file.
 
