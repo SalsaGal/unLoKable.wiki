@@ -14,7 +14,7 @@ There are three revisions, while no official name is given we have named them:
 
 Read left to right, the magic number should always read "DNSa". After loading the header, the program uses the header size as an offset into the file's main body. However since the specification uses 4-byte alignment once a section has been loaded, the number in the header size must be adjusted. If the size is not a multiple of four, increase it to the next multiple of four.
 
-### Soul Reaver Header
+#### Soul Reaver Header
 
 | Name                | Type                    | Endianness |
 | ------------------- | ----------------------- | ---------- |
@@ -29,7 +29,7 @@ Read left to right, the magic number should always read "DNSa". After loading th
 | Reverb mode         | Unsigned 32 bit integer | Little     |
 | Reverb depth        | Unsigned 32 bit integer | Little     |
 
-### Prototype Header
+#### Prototype Header
 
 | Name                | Type                    | Endianness |
 | ------------------- | ----------------------- | ---------- |
@@ -45,7 +45,7 @@ Read left to right, the magic number should always read "DNSa". After loading th
 | Reverb mode         | Unsigned 16 bit integer | Little     |
 | Reverb depth        | Unsigned 16 bit integer | Little     |
 
-### Gex Header
+#### Gex Header
 
 | Name                | Type                    | Endianness |
 | ------------------- | ----------------------- | ---------- |
