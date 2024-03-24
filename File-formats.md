@@ -72,6 +72,26 @@ The header specifies how many programs are present, this number cannot exceed 16
 | Program panning position | Unsigned 8 bit integer  | N/A        |
 | Unused                   | Unsigned 16 bit integer | Little     |
 
+### Zone Structure
+
+The header also specifies the maximum zone count.
+
+| Name                        | Type                    | Endianness | Range            | Default |
+| --------------------------- | ----------------------- | ---------- | ---------------- | ------- |
+| Priority                    | Unsigned 8 bit integer  | Little     |                  |         |
+| Parent program              | Unsigned 8 bit integer  | Little     |                  |         |
+| Zone volume                 | Unsigned 8 bit integer  | Little     | 0 - 127          | 127     |
+| Zone panning position       | Unsigned 8 bit integer  | Little     | 0 - 127          | 64      |
+| Root key                    | Unsigned 8 bit integer  | Little     | 0 - 127          | 60      |
+| Pitch finetuning            | Unsigned 8 bit integer  | Little     |                  |         |
+| Lowest key                  | Unsigned 8 bit integer  | Little     | 0 - 127          | 127     |
+| Highest key                 | Unsigned 8 bit integer  | Little     | Lowest key - 127 | 127     |
+| Mode                        | Unsigned 8 bit integer  | Little     |                  |         |
+| Maximum pitch bending range | Unsigned 8 bit integer  | Little     | 0 - ...          |         |
+| ADSR 1                      | Unsigned 16 bit integer | Little     |                  |         |
+| ADSR 2                      | Unsigned 16 bit integer | Little     |                  |         |
+| Wave index                  | Unsigned 16 bit integer | Little     |                  |         |
+
 ## MUS/SAM format
 
 ## MSQ format
