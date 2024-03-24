@@ -11,7 +11,7 @@ There are two main stream codecs:
 - 1 (0x01): `PCM16_LE`
 - 16 (0x10): `SONY_4BIT_ADPCM`/VAG
 
-If the case is the latter, the audio data must be split up into chunks that are 16 bytes wide, refer to the [VAG chunk format](https://github.com/SalsaGal/able/wiki/VAG#audio-chunks).
+If the case is the latter, the audio data must be split up into chunks that are 16 bytes wide, refer to the [VAG chunk format](https://github.com/SalsaGal/able/wiki/File-Format:-VAG#audio-chunks).
 
 The sample rate and number of channels must always be greater than 0.
 
