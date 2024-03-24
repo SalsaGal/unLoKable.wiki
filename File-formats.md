@@ -12,6 +12,8 @@ There are three revisions, while no official name is given we have named them:
 | `prototype`   | A revision that can be found in early prototypes of the game "Soul Reaver", but it's possible it can be found in other places as well. |
 | `gex`         | An old revision that can be found in early Crystal Dynamics games such as "Gex". |
 
+Read left to right, the magic number should always read "DNSa". After loading the header, the program uses the header size as an offset into the file's main body. However since the specification uses 4-byte alignment once a section has been loaded, the number in the header size must be adjusted. If the size is not a multiple of four, increase it to the next multiple of four.
+
 ### Soul Reaver Header
 
 | Name                | Type                    | Endianness |
