@@ -1,10 +1,8 @@
-## `snd`/`smp` Format
-
 `.snd`/`.smp` is a proprietary format developed by Crystal Dynamics. Its purpose is to store sequences, custom samples, instrument attributes, etc... Very similar concept to Sony's format (.SEQ/.VH/.VB/.VAB) developed for the PlayStation, or in broader terms, it's a similar concept to MIDI files with their respective SoundFonts or DownLoadable Sounds (.mid/.sf2/.dls). The format is used in Crystal Dynamics games that were developed between 1994 to 2000.
 
-### `snd`
+## `snd`
 
-#### Header
+### Header
 
 There are three revisions, while no official name is given we have named them:
 
@@ -16,7 +14,7 @@ There are three revisions, while no official name is given we have named them:
 
 Read left to right, the magic number should always read "DNSa". After loading the header, the program uses the header size as an offset into the file's main body. However since the specification uses 4-byte alignment once a section has been loaded, the number in the header size must be adjusted. If the size is not a multiple of four, increase it to the next multiple of four.
 
-##### Soul Reaver Header
+#### Soul Reaver Header
 
 | Name                | Type                    | Endianness |
 | ------------------- | ----------------------- | ---------- |
@@ -31,7 +29,7 @@ Read left to right, the magic number should always read "DNSa". After loading th
 | Reverb mode         | Unsigned 32 bit integer | Little     |
 | Reverb depth        | Unsigned 32 bit integer | Little     |
 
-##### Prototype Header
+#### Prototype Header
 
 | Name                | Type                    | Endianness |
 | ------------------- | ----------------------- | ---------- |
@@ -47,7 +45,7 @@ Read left to right, the magic number should always read "DNSa". After loading th
 | Reverb mode         | Unsigned 16 bit integer | Little     |
 | Reverb depth        | Unsigned 16 bit integer | Little     |
 
-##### Gex Header
+#### Gex Header
 
 | Name                | Type                    | Endianness |
 | ------------------- | ----------------------- | ---------- |
@@ -62,7 +60,7 @@ Read left to right, the magic number should always read "DNSa". After loading th
 | Reverb mode         | Unsigned 16 bit integer | Little     |
 | Reverb depth        | Unsigned 16 bit integer | Little     |
 
-#### Program Structure
+### Program Structure
 
 The header specifies how many programs are present, this number cannot exceed 16. Each program has at most 16 zones associated with it. The volume can range from 0 to 127, with a default of 127. The panning has the same range of 0 to 127, but has a default of 64.
 
@@ -74,7 +72,7 @@ The header specifies how many programs are present, this number cannot exceed 16
 | Program panning position | Unsigned 8 bit integer  | N/A        | 0 - 127 | 64      |
 | Unused                   | Unsigned 16 bit integer | Little     |         |         |
 
-#### Zone Structure
+### Zone Structure
 
 The header also specifies the maximum zone count.
 
@@ -94,7 +92,7 @@ The header also specifies the maximum zone count.
 | ADSR 2                      | Unsigned 16 bit integer | Little     |                  |         |
 | Wave index                  | Unsigned 16 bit integer | Little     |                  |         |
 
-#### Wave Offsets
+### Wave Offsets
 
 These are the offsets to where the waves/samples are stored, the number is specified by the header. Sometimes these are relative, and sometimes absolute, to deal with this take the first offset from the list and subtract all other values from that to get an offset from the beginning of the list:
 
@@ -110,7 +108,7 @@ The reason for the confusion is because the numbers sometimes refer to absolute 
 | ------------ | ----------------------------- | ---------- |
 | Wave offsets | Unsigned 32 bit integer array | Little     |
 
-#### Sequence Offsets
+### Sequence Offsets
 
 The number of sequences is specified in the header. The offsets are relative to where the first sequence appears in the `snd` file; the first offset should always be 0.
 
@@ -118,7 +116,7 @@ The number of sequences is specified in the header. The offsets are relative to 
 | ---------------- | ----------------------------- | ---------- |
 | Sequence offsets | Unsigned 32 bit integer array | Little     |
 
-#### Label Offsets
+### Label Offsets
 
 The number of labels is specified in the header, note the usage is currently a little unclear.
 
@@ -126,7 +124,7 @@ The number of labels is specified in the header, note the usage is currently a l
 | ------------- | ----------------------------- | ---------- |
 | Label offsets | Unsigned 32 bit integer array | Little     |
 
-#### Sequences
+### Sequences
 
 After loading all of the label offsets you should arrive at the first sequence of the `snd` file, this is where the relative sequence offsets are used.
 
@@ -136,17 +134,3 @@ Each sequence can have to possible magic numbers:
 - **QSMa**, a "Type 1" sequence. The extension `msq` is used which resembles the acronym found in the magic number.
 
 After loading these, the `snd` file should be complete.
-
-## MUS/SAM format
-
-## MSQ format
-
-## CDS format
-
-## MUL format
-
-## ADS format
-
-## VAG format
-
-## VAB format
