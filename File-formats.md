@@ -102,7 +102,7 @@ These are the offsets to where the waves/samples are stored, the number is speci
 1235 -> 0035
 ```
 
-The reason for the confusion is because the numbers sometimes refer to absolute memory addresses in the PlayStation's RAM, rather than offsets into the file. The offsets are all relative to the beginning of the `smp` body, so make sure to load the `smp` header before using them.
+The reason for the confusion is because the numbers sometimes refer to absolute memory addresses in the PlayStation's SPU buffer, rather than offsets into the file. The offsets are all relative to the beginning of the `smp` body, so make sure to load the `smp` header before using them.
 
 | Name         | Type                          | Endianness |
 | ------------ | ----------------------------- | ---------- |
