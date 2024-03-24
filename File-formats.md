@@ -110,6 +110,14 @@ The reason for the confusion is because the numbers sometimes refer to absolute 
 | ------------ | ----------------------------- | ---------- |
 | Wave offsets | Unsigned 32 bit integer array | Little     |
 
+#### Sequence Offsets
+
+The number of sequences is specified in the header. The offsets are relative to where the first sequence appears in the `snd` file; the first offset should always be 0.
+
+| Name             | Type                          | Endianness |
+| ---------------- | ----------------------------- | ---------- |
+| Sequence offsets | Unsigned 32 bit integer array | Little     |
+
 ## MUS/SAM format
 
 ## MSQ format
