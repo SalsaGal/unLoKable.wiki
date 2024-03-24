@@ -118,6 +118,14 @@ The number of sequences is specified in the header. The offsets are relative to 
 | ---------------- | ----------------------------- | ---------- |
 | Sequence offsets | Unsigned 32 bit integer array | Little     |
 
+#### Label Offsets
+
+The number of labels is specified in the `snd` header, note the usage is currently a ltitle unclear.
+
+| Name          | Type                          | Endianness |
+| ------------- | ----------------------------- | ---------- |
+| Label offsets | Unsigned 32 bit integer array | Little     |
+
 ## MUS/SAM format
 
 ## MSQ format
