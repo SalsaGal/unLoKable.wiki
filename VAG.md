@@ -1,0 +1,28 @@
+`vag` is a proprietary format developed by Sony. It is designed to store audio streams, specifically `SONY_4BIT_ADPCM` streams using a similar concept to traditional `wav` files but with a much simpler header. This one in particular is the simple mono variant, other variants exist, but this is the most common.
+
+It was used on many PlayStation 1 and PlayStation 2 games.
+
+The header should always be "VAGp", and the header size is typically 48 bytes, but sometimes there might be extra padding of 16 zeros making the header 64 bytes long. The sample rate and body size must be at least zero.
+
+| Name         | Type                       | Endianness |
+| ------------ | -------------------------- | ---------- |
+| Magic number | ASCII character x4         | N/A        |
+| Version      | Unsigned 32 bit integer    | Big        |
+| Reserved     | Unsigned 32 bit integer    | Big        |
+| Body size    | Unsigned 32 bit integer    | Big        |
+| Sample rate  | Unsigned 32 bit integer    | Big        |
+| Reserved     | Unsigned 32 bit integer x3 | Big        |
+| Name         | ASCII name x16             | N/A        |
+
+The body continues until the end of the file.
+
+## Audio Chunks
+
+Audio data is split up into chunks that are each 16 bytes wide.
+
+| Bytes | Name           | Description                                                  |
+| ----- | -------------- | ------------------------------------------------------------ |
+| 0     | Shift / Filter |                                                              |
+| 1     | Flag           | Others are possible, but most common are 0, 1, 2, 3 (loop end), 6 (loop start), and 7 (stop). |
+| 2-16  | ADPCM          | Data of 28 samples in total                                  |
+
