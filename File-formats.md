@@ -120,7 +120,7 @@ The number of sequences is specified in the header. The offsets are relative to 
 
 #### Label Offsets
 
-The number of labels is specified in the `snd` header, note the usage is currently a ltitle unclear.
+The number of labels is specified in the header, note the usage is currently a little unclear.
 
 | Name          | Type                          | Endianness |
 | ------------- | ----------------------------- | ---------- |
@@ -128,11 +128,11 @@ The number of labels is specified in the `snd` header, note the usage is current
 
 #### Sequences
 
-After loading all of the label offsets you should arrive at the first sequence o the `snd` file, this is where the relative sequence offsets are used.
+After loading all of the label offsets you should arrive at the first sequence of the `snd` file, this is where the relative sequence offsets are used.
 
 Each sequence can have to possible magic numbers:
 
-- **QESa**, a "Type 0" sequence. When we export it we give it the extension `cds`, standing for "Crystal Dynamics Sequence". `seq` is n't used since it is already a real format used for PlayStation sequences.
+- **QESa**, a "Type 0" sequence. When we export it we give it the extension `cds`, standing for "Crystal Dynamics Sequence". `seq` isn't used since it is already a real format used for PlayStation sequences.
 - **QSMa**, a "Type 1" sequence. The extension `msq` is used which resembles the acronym found in the magic number.
 
 After loading these, the `snd` file should be complete.
