@@ -92,6 +92,20 @@ The header also specifies the maximum zone count.
 | ADSR 2                      | Unsigned 16 bit integer | Little     |                  |         |
 | Wave index                  | Unsigned 16 bit integer | Little     |                  |         |
 
+### Wave Offsets
+
+These are the offsets to where the waves/samples are stored, the number is specified by the header. Sometimes these are relative, and sometimes absolute, to deal with this take the first offset from the list and subtract all other values from that to get an offset from the beginning of the list:
+$$
+1200 &\rightarrow 0000\\
+1220 &\rightarrow 0020\\
+1235 &\rightarrow 0035\\
+$$
+The reason for the confusion is because the numbers sometimes refer to absolute memory addresses in the PlayStation's RAM, rather than offsets into the file. The offsets are all relative to the beginning of the `smp` body, so make sure to load the `smp` header before using them.
+
+| Name         | Type                          | Endianness |
+| ------------ | ----------------------------- | ---------- |
+| Wave offsets | Unsigned 32 bit integer array | Little     |
+
 ## MUS/SAM format
 
 ## MSQ format
