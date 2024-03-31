@@ -29,4 +29,4 @@ Audio data is split up into chunks that are each 16 bytes wide.
 | 1     | Flag           | **0**: No operation<br />**1**: End<br />**2**: Loop<br />**3**: Loop end<br />**4**: Start<br />**6**: Loop start<br />**7**: Stop |
 | 2-15  | ADPCM          | Data of 28 PCM samples in total (after decoding)             |
 
-If a flag of 7 (stop) is encountered, that chunk will not be read and program still playing after reading the previous one.
+If a flag of 7 (stop) is encountered, that chunk will not be read and the program will stop playing after reading the previous one.
