@@ -15,3 +15,5 @@ The magic number should be "pQES".
 ## Body
 
 The body of a `seq` file is comprised of a set of commands that highly resemble the command set of MIDI files, in fact most of them look identical. To convert a `seq` file into a standard SMF0 MIDI file, use [seq2mid](https://github.com/loveemu/seq2mid). The body continues until the end of the file, and should be terminated with FF2F00.
+
+FF5103XXXXXX is used for changing tempo in MIDI, however the `seq` format uses FF51XXXXXX instead.
