@@ -2,29 +2,27 @@ A proprietary format developed by Sony. Its purpose is to store custom samples, 
 
 ## Header
 
-The magic number should be "pBAV". The number of programs cannot exceed 128, and the number of waves cannot exceed 255. The volume has a range from 0 to 127, defaulting at 127. The panning has the same range, but defaults at 64.
+The magic number should be "pBAV".
 
-| Name               | Type                    | Endianness |
-| ------------------ | ----------------------- | ---------- |
-| Magic number       | ASCII character x4      | N/A        |
-| Version            | Unsigned 32 bit integer | Little     |
-| VAB ID             | Unsigned 32 bit integer | Little     |
-| Total file size    | Unsigned 32 bit integer | Little     |
-| Reserved           | Unsigned 16 bit integer | Little     |
-| Number of programs | Unsigned 16 bit integer | Little     |
-| Number of zones    | Unsigned 16 bit integer | Little     |
-| Number of waves    | Unsigned 16 bit integer | Little     |
-| Master volume      | Signed 8 bit integer    | N/A        |
-| Master panning     | Signed 8 bit integer    | N/A        |
-| Bank attributes 1  | Unsigned 8 bit integer  | N/A        |
-| Bank attributes 2  | Unsigned 8 bit integer  | N/A        |
-| Reserved           | Unsigned 32 bit integer | Little     |
+| Name               | Type                    | Endianness | Range | Default |
+| ------------------ | ----------------------- | ---------- | ----- | ------- |
+| Magic number       | ASCII character x4      | N/A        |       |         |
+| Version            | Unsigned 32 bit integer | Little     |       |         |
+| VAB ID             | Unsigned 32 bit integer | Little     |       |         |
+| Total file size    | Unsigned 32 bit integer | Little     |       |         |
+| Reserved           | Unsigned 16 bit integer | Little     |       |         |
+| Number of programs | Unsigned 16 bit integer | Little     | 0-128 |         |
+| Number of zones    | Unsigned 16 bit integer | Little     | 0-255 |         |
+| Number of waves    | Unsigned 16 bit integer | Little     |       |         |
+| Master volume      | Signed 8 bit integer    | N/A        | 0-127 | 127     |
+| Master panning     | Signed 8 bit integer    | N/A        | 0-127 | 64      |
+| Bank attributes 1  | Unsigned 8 bit integer  | N/A        |       |         |
+| Bank attributes 2  | Unsigned 8 bit integer  | N/A        |       |         |
+| Reserved           | Unsigned 32 bit integer | Little     |       |         |
 
 ## Program
 
 The entire program section has a fixed size of 2048 bytes, each program using 16 bytes. This means there can be no more than 128 programs. If there are less then the remaining space is padded with zeros.
-
-Each program cannot have more than 16 zones. Program volume and panning have a range of 0 to 127 and have defaults of 127 and 64 respectively.
 
 There is, however, an exception. If a program has 0 zones associated to it, then the program entry is empty. This means it reserves no zones when the structures get loaded. An empty program doesn't get counted in the total count of programs found in the main header, but it still exists and should be considered valid. It still occupies a slot of 16 bytes and must be accounted for.
 
@@ -38,17 +36,17 @@ For example:
 
 While there are 5 programs in total, program number three has zero zones so the header will say there are only 4 in total.
 
-| Name                    | Type                    | Endianness |
-| ----------------------- | ----------------------- | ---------- |
-| Number of program zones | Unsigned 8 bit integer  | N/A        |
-| Program volume          | Signed 8 bit integer    | N/A        |
-| Program priority        | Unsigned 8 bit integer  | N/A        |
-| Program mode            | Unsigned 8 bit integer  | N/A        |
-| Program panning         | Signed 8 bit integer    | N/A        |
-| Reserved                | Unsigned 8 bit integer  | N/A        |
-| Program attribute       | Unsigned 16 bit integer | Little     |
-| Reserved                | Unsigned 32 bit integer | Little     |
-| Reserved                | Unsigned 32 bit integer | Little     |
+| Name                    | Type                    | Endianness | Range | Default |
+| ----------------------- | ----------------------- | ---------- | ----- | ------- |
+| Number of program zones | Unsigned 8 bit integer  | N/A        | 0-16  |         |
+| Program volume          | Signed 8 bit integer    | N/A        | 0-127 | 127     |
+| Program priority        | Unsigned 8 bit integer  | N/A        |       |         |
+| Program mode            | Unsigned 8 bit integer  | N/A        |       |         |
+| Program panning         | Signed 8 bit integer    | N/A        | 0-127 | 64      |
+| Reserved                | Unsigned 8 bit integer  | N/A        |       |         |
+| Program attribute       | Unsigned 16 bit integer | Little     |       |         |
+| Reserved                | Unsigned 32 bit integer | Little     |       |         |
+| Reserved                | Unsigned 32 bit integer | Little     |       |         |
 
 ## Zone
 
