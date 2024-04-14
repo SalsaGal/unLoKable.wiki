@@ -1,5 +1,7 @@
 A proprietary format developed by Sony. Its purpose is to store custom samples, instrument attributes, etc.. Very similar concept to SoundFonts or DownLoadable Sounds (`sf2`/`dls` files). Developed solely for use on the PlayStation to better integrate with its sound hardware capabilities. It was used on many PlayStation games. Even though the standard extension is `vab`, it is more common to find it split into two pieces, a `vh` file (VAB header) and a `vb` file (VAB body). To get a full `vab` file out of the two, simply concatenate them.
 
+The reason the files are commonly split in half, is so that the entire body can be loaded into the SPU buffer directly. The body file cannot be bigger than 512 kilobytes, as the buffer only has that much space.
+
 ## Header
 
 The magic number should be "pBAV".
