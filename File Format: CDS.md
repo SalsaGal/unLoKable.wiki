@@ -27,20 +27,25 @@ A loop begins with 0xFF2E01XX and terminates with 0xFF2F00. Sometimes these loop
 | FF0101XX            |                                                              |
 | FF0201XX            |                                                              |
 | FF0300              |                                                              |
+| FF0400              |                                                              |
 | FF0503XXXXXX        | Set tempo (XXXXXX is the quarter note time in Big Endian), it is the equivalent of FF5103XXXXXX in standard MIDI, which is the command for changing the quarter note time/tempo |
 | FF0601XX            |                                                              |
 | FF0701XX            |                                                              |
 | FF0800              |                                                              |
 | FF0900              |                                                              |
+| FF0A00              |                                                              |
 | FF0B00              |                                                              |
 | FF0E01XX            |                                                              |
 | FF1001XX            |                                                              |
+| FF1200              |                                                              |
+| FF1300              |                                                              |
 | FF1402XXXX          |                                                              |
 | FF1502XXXX          |                                                              |
 | FF1802XXXX          |                                                              |
 | FF1A01XX            |                                                              |
 | FF1C01XX            |                                                              |
 | FF2401XX            |                                                              |
+| FF2501XX            |                                                              |
 | FF2902XXXX          |                                                              |
 | FF2E01XX            | Loop begin (XX is the number of times the loop has to be read. If XX = 0 then the loop gets read infinitely many times) |
 | FF2F00              | Loop end, but in standard MIDI makes the whole track stop (Crystal Dynamics used FF4400 for this) |
@@ -50,6 +55,7 @@ A loop begins with 0xFF2E01XX and terminates with 0xFF2F00. Sometimes these loop
 | FF3402XXXX          |                                                              |
 | FF3502XXXX          |                                                              |
 | FF3602XXXX          |                                                              |
+| FF3802XXXX          |                                                              |
 | FF3903XXXXXX        | Beginning of 'Type 0' sequence(?). Probably incorrect guess  |
 | FF3A03XXXXXX        |                                                              |
 | FF3B03XXXXXX        |                                                              |
@@ -62,6 +68,7 @@ A loop begins with 0xFF2E01XX and terminates with 0xFF2F00. Sometimes these loop
 | FF4300              |                                                              |
 | FF4400              | Stop/End                                                     |
 | FF4506XXXXXXXXXXXX  |                                                              |
+| FF4801XX            |                                                              |
 | FF4900              |                                                              |
 | FF4B02XXXX          |                                                              |
 | FF4C02XXXX          |                                                              |
