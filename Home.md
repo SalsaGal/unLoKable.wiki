@@ -35,5 +35,5 @@ It's a format whose data is interleaved, meaning the type of content keeps switc
 The chunks can have an arbitrary non-fixed size.
 Generally speaking the content that can be found in .MUL files is real-time cinematic sequences and streamed multichannel audio.
 
-The end goal is to parse and convert these formats into more popular and standard formats, like standard MIDI files (.MID), PlayStation sequences (.SEQ), SoundFonts (.SF2), Downloadable Sounds (.DLS), PlayStation VAG banks (.VAB) and streamed audio (.WAV, .FLAC, .MP3, .OGG, etc.).
+The end goal is to parse and convert these formats into more popular and standard formats, like standard MIDI files (.MID), PlayStation sequences ([.SEQ](https://github.com/SalsaGal/unLoKable/wiki/File-Format:-SEQ)), SoundFonts (.SF2), Downloadable Sounds (.DLS), PlayStation [VAG](https://github.com/SalsaGal/unLoKable/wiki/File-Format:-VAG) banks ([.VAB](https://github.com/SalsaGal/unLoKable/wiki/File-Format:-VAB)) and streamed audio (.WAV, .FLAC, .MP3, .OGG, etc.).
 However the tools are only capable of doing parsing, simple conversion and extraction, so the remaining steps can be achieved with other tools, like VGMTrans, LoopingAudioConverter, foobar2000, sf2cmp and many many others.
