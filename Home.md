@@ -9,7 +9,9 @@ Examples of games that use these formats include:
 - Legacy of Kain games (Soul Reaver 1 & 2 and Defiance)
 - Walt Disney World Quest: Magical Racing Tour
 
-An oversimplified view of what each format is and what they're used for:
+Be sure to familiarise yourself with the [definitions](https://github.com/SalsaGal/unLoKable/wiki/Definitions) before continuing.
+
+## Format Summary
 
 [.SND and .SMP](https://github.com/SalsaGal/unLoKable/wiki/File-Format:-SND-and-SMP) can mostly be found in Crystal Dynamics PlayStation games and their structure is conceptually very similar to .VH/.VB/.VAB/.SEQ/.SEP files (the default formats for PlayStation soundbanks and sequences).
 The key differences are that they're much more space-efficient compared to regular .VAB/.SEQ and that they're tailored specifically to work with Crystal Dynamics' audio engine.
