@@ -130,6 +130,13 @@ If Program zone root key is -1, then it means there will be no root key applied 
 
 Program zone key high must always be greater or equal to Program zone key low. Same applies for the program zone velocity.
 
+Rather than having a resolution of 100 steps between notes (as in cents), the following entries have 256 steps between notes. To convert to cents, the steps must be scaled to fit.
+
+- Keynum hold
+- Keynum decay
+- Modulation envelope to pitch
+- Vibrato to pitch
+
 | Name                         | Type                    | Endianness |
 | ---------------------------- | ----------------------- | ---------- |
 | Program zone fine tuning     | Signed 32 bit integer   | Little     |
