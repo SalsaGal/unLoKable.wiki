@@ -120,7 +120,7 @@ There are as many programs as specified in the header. Inside each entry is a ce
 
 #### Program Zone
 
-There are as many program zones as specified in the program entry. The fields "Base priority", "Modulation envelope", and "Modulation envelope to pitch" are not present in the 1.8 version. "Program zone velocity low/high" and "Preset zone velocity low/high" are present however they are not used.
+There are as many program zones as specified in the program entry.
 
 Program zone fine tuning follows the same logic as the variable Wave fine tuning found in the Wave entry structure.
 
@@ -136,6 +136,31 @@ Rather than having a resolution of 100 steps between notes (as in cents), the fo
 - Keynum decay
 - Modulation envelope to pitch
 - Vibrato to pitch
+
+##### 1.8
+
+"Program zone velocity low/high" and "Preset zone velocity low/high" are present, however they are not used.
+
+| Name                         | Type                    | Endianness |
+| ---------------------------- | ----------------------- | ---------- |
+| Program zone fine tuning     | Signed 32 bit integer   | Little     |
+| Program zone reverb          | Signed 32 bit integer   | Little     |
+| Panning                      | 32 bit float            | Little     |
+| Keynum hold                  | Unsigned 32 bit integer | Little     |
+| Keynum decay                 | Unsigned 32 bit integer | Little     |
+| Volume envelope              | Envelope                | N/A        |
+| Volume envelope attenuation  | 32 bit float            | Little     |
+| Vibrato delay                | 32 bit float            | Little     |
+| Vibrato frequency            | 32 bit float            | Little     |
+| Vibrato to pitch             | 32 bit float            | Little     |
+| Program zone root key        | Signed 32 bit integer   | Little     |
+| Program zone key low         | Unsigned 8 bit integer  | N/A        |
+| Program zone key high        | Unsigned 8 bit integer  | N/A        |
+| Program zone velocity low    | Unsigned 8 bit integer  | N/A        |
+| Program zone velocity high   | Unsigned 8 bit integer  | N/A        |
+| Wave index                   | Unsigned 32 bit integer | Little     |
+
+##### 1.14 and 1.20
 
 | Name                         | Type                    | Endianness |
 | ---------------------------- | ----------------------- | ---------- |
