@@ -139,7 +139,7 @@ Rather than having a resolution of 100 steps between notes (as in cents), the fo
 
 ##### 1.8
 
-"Program zone velocity low/high" and "Preset zone velocity low/high" are present, however they are not used.
+"Program zone velocity low/high" are present, however they are not used.
 
 | Name                         | Type                    | Endianness |
 | ---------------------------- | ----------------------- | ---------- |
@@ -211,7 +211,7 @@ There are as many presets as specified in the header.
 
 #### Preset Zone
 
-Preset zone root key is handled the same way as Program zone root key, if equal to -1 don't use it.
+Preset zone root key is handled the same way as Program zone root key, if equal to -1 don't use it. In version 1.8, "Preset zone velocity low/high" are present, however they are unused.
 
 Preset zone key high must always be greater than or equal to Preset zone key low, the same applies to the Preset zone velocity.
 
