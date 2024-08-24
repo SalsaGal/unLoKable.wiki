@@ -8,11 +8,11 @@ Names can be up to 20 ASCII characters. If not all 20 are used then the name ter
 
 ### Header
 
-There are currently two known versions of the `mus` header, 1.14 used in early 2000s Crystal Dynamics  games while 1.20 is used in later games.
+There are currently three known versions of the `mus` header, 1.8 and 1.14 used in early 2000s Crystal Dynamics games while 1.20 is used in later games.
 
 The magic number should be "Mus!".
 
-#### 1.14
+#### 1.8 and 1.14
 
 | Name                      | Type                    | Endianness |
 | ------------------------- | ----------------------- | ---------- |
@@ -120,7 +120,7 @@ There are as many programs as specified in the header. Inside each entry is a ce
 
 #### Program Zone
 
-There are as many program zones as specified in the program entry.
+There are as many program zones as specified in the program entry. The fields "Base priority", "Modulation envelope", and "Modulation envelope to pitch" are not present in the 1.8 version. "Program zone velocity low/high" and "Preset zone velocity low/high" are present however they are not used.
 
 Program zone fine tuning follows the same logic as the variable Wave fine tuning found in the Wave entry structure.
 
@@ -153,7 +153,7 @@ Rather than having a resolution of 100 steps between notes (as in cents), the fo
 | Program zone key low         | Unsigned 8 bit integer  | N/A        |
 | Program zone key high        | Unsigned 8 bit integer  | N/A        |
 | Program zone velocity low    | Unsigned 8 bit integer  | N/A        |
-| Program zone velocity hight  | Unsigned 8 bit integer  | N/A        |
+| Program zone velocity high   | Unsigned 8 bit integer  | N/A        |
 | Wave index                   | Unsigned 32 bit integer | Little     |
 | Base priority                | 32 bit float            | Little     |
 | Modulation envelope          | Envelope                | N/A        |
