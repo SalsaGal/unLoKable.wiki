@@ -229,3 +229,15 @@ After the last preset zone has been loaded the header of the first sequence star
 ### Label Offsets
 
 There are as many labels as specified in the header. The use of labels is not well documented. If they are not needed they can be skipped. After loading them you should reach the end of the file.
+
+## Sam
+
+### Header
+
+Occasionally can have a header if the magic number "Sam!" is detected. The body size is never correct and should not be used.
+
+| Name         | Type                    | Endianness |
+| ------------ | ----------------------- | ---------- |
+| Magic number | ASCII character x4      | N/A        |
+| Body size    | Unsigned 32 bit integer | Little     |
+
