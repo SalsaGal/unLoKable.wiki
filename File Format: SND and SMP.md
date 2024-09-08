@@ -72,6 +72,8 @@ The header specifies how many programs are present, this number cannot exceed 16
 | Program panning position | Unsigned 8 bit integer  | N/A        | 0 - 127 | 64      |
 | Unused                   | Unsigned 16 bit integer | Little     |         |         |
 
+A program can sometimes request more zones when there are no more left. In this case the program should be treated as if it has zero zones.
+
 ### Zone Structure
 
 The header also specifies the maximum zone count.
