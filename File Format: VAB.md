@@ -50,6 +50,8 @@ While there are 5 programs in total, program number three has zero zones so the 
 | Reserved                | Unsigned 32 bit integer | Little     |       |         |
 | Reserved                | Unsigned 32 bit integer | Little     |       |         |
 
+We used the "Program attribute" field as a way to support the multi-bank system used in [SND files](https://github.com/SalsaGal/unLoKable/wiki/File-Format:-SND-and-SMP#zone-structure).
+
 ## Zone
 
 Each program is going to reserve an area of 512 bytes for its zones. Each zone occupies 32 bytes, leaving 16 zones per program. If less than 16 are used, the bytes must be padded with zeros.
