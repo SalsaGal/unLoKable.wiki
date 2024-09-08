@@ -78,6 +78,8 @@ A program can sometimes request more zones when there are no more left. In this 
 
 The header also specifies the maximum zone count.
 
+Banks are used to collect multiple instrument patches together, with each bank number being associated with a set of patches. This is a problem because the "Parent program" entry does not know this and only functions as a patch index. When this index returns to 0, it marks the beginning of a new bank.
+
 | Name                        | Type                    | Endianness | Range            | Default |
 | --------------------------- | ----------------------- | ---------- | ---------------- | ------- |
 | Priority                    | Unsigned 8 bit integer  | Little     |                  |         |
