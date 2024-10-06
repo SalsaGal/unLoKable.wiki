@@ -73,6 +73,7 @@ A loop begins with 0xFF2E01XX and terminates with 0xFF2F00. Sometimes these loop
 | FF4B02XXXX          |                                                              |
 | FF4C02XXXX          |                                                              |
 | FF4D02XXXX          |                                                              |
+| FF5002XXXX          |                                                              |
 | FFF0nnXXXXXXXXXX... | ASCII Text. Probably used for manufacturer's ID, but here it can output any text. "nn" is the number of how many "XX" bytes are gonna be found. |
 | FFF104XXXXXXXX      |                                                              |
 
