@@ -132,7 +132,7 @@ The number of labels is specified in the header, note the usage is currently a l
 
 After loading all of the label offsets you should arrive at the first sequence of the `snd` file, this is where the relative sequence offsets are used.
 
-Each sequence can have to possible magic numbers:
+Each sequence can have two possible magic numbers:
 
 - **QESa**, a "Type 0" sequence. When we export it we give it the extension `cds`, standing for "Crystal Dynamics Sequence". `seq` isn't used since it is already a real format used for PlayStation sequences.
 - **QSMa**, a "Type 1" sequence. The extension `msq` is used which resembles the acronym found in the magic number.
