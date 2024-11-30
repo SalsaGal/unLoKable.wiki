@@ -15,7 +15,7 @@ If the case is the latter, the audio data must be split up into chunks that are 
 
 The sample rate and number of channels must always be greater than 0.
 
-The interleave species how many bytes to read for each channel, for example if the stream has 2 channels (normal stereo) and the interleave is set to 64, the bytes will be read as
+The interleave specifies how many bytes to read for each channel, for example if the stream has 2 channels (normal stereo) and the interleave is set to 64, the bytes will be read as
 
 - 64 bytes for the left channel
 - 64 bytes for the right channel
